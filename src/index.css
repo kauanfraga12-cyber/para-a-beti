@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@layer base {
+  html, body, #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :where(button, a, input, textarea, select):focus-visible {
+    outline: 2px solid #ff8da1;
+    outline-offset: 3px;
+  }
+}
+
+.ui-vignette {
+  background: radial-gradient(circle at 50% 45%, transparent 42%, rgba(6, 4, 10, 0.55) 100%);
+}
+
+.ui-scanlines {
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 235, 245, 0.035) 0 1px,
+    transparent 1px 4px
+  );
+  opacity: 0.4;
+}
+
+.font-display {
+  font-family: 'Fredoka', system-ui, sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes fallHeart {
+  0% { transform: translateY(-10vh) rotate(0deg); opacity: 0; }
+  10% { opacity: 0.9; }
+  90% { opacity: 0.9; }
+  100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+}
+
+@keyframes shakeHit {
+  10%, 90% { transform: translate3d(-2px, 0, 0); }
+  20%, 80% { transform: translate3d(4px, 0, 0); }
+  30%, 70% { transform: translate3d(-6px, 0, 0); }
+  40%, 60% { transform: translate3d(6px, 0, 0); }
+}
+
+@keyframes glitchShift {
+  0%, 100% { transform: translate(0, 0); }
+  20% { transform: translate(-2px, 1px); }
+  40% { transform: translate(2px, -1px); }
+  60% { transform: translate(-1px, -1px); }
+  80% { transform: translate(1px, 2px); }
+}
+
+@keyframes challengeEnter {
+  0% { opacity: 0; translate: 0 12px; scale: 0.985; }
+  72% { opacity: 1; translate: 0 -2px; scale: 1.006; }
+  100% { translate: 0 0; scale: 1; }
+}
+
+@keyframes challengeFeedback {
+  0% { scale: 0.82; opacity: 0.65; }
+  70% { scale: 1.14; opacity: 1; }
+  100% { scale: 1; }
+}
+
+@keyframes npcIdle {
+  0%, 100% {
+    transform: translateY(0px) scaleX(1) scaleY(1);
+  }
+  50% {
+    transform: translateY(-2.5px) scaleX(0.985) scaleY(1.035);
+  }
+}
+
+@keyframes npcWalk {
+  0% {
+    transform: translateY(0px) rotate(-4deg) scaleX(1.03) scaleY(0.96);
+  }
+  25% {
+    transform: translateY(-6px) rotate(0deg) scaleX(0.97) scaleY(1.04);
+  }
+  50% {
+    transform: translateY(0px) rotate(4deg) scaleX(1.03) scaleY(0.96);
+  }
+  75% {
+    transform: translateY(-6px) rotate(0deg) scaleX(0.97) scaleY(1.04);
+  }
+  100% {
+    transform: translateY(0px) rotate(-4deg) scaleX(1.03) scaleY(0.96);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 2.8s ease-in-out infinite;
+}
+
+.animate-shake-hit {
+  animation: shakeHit 0.35s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+.animate-glitch {
+  animation: glitchShift 1.6s infinite;
+}
+
+.challenge-enter {
+  animation: challengeEnter 380ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.challenge-feedback {
+  animation: challengeFeedback 220ms ease-out both;
+}
+
+.npc-anim-idle {
+  animation: npcIdle 1.85s ease-in-out infinite;
+  transform-origin: bottom center;
+  will-change: transform;
+}
+
+.npc-anim-walk {
+  animation: npcWalk 0.44s linear infinite;
+  transform-origin: bottom center;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-shake-hit,
+  .animate-glitch,
+  .challenge-enter,
+  .challenge-feedback,
+  .npc-anim-idle,
+  .npc-anim-walk {
+    animation: none !important;
+  }
+}

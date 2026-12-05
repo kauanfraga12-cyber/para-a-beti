@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "defaultModelId": "eleven_v4",
+  "voices": {
+    "beti": null,
+    "cat": null,
+    "goblin": null,
+    "villager_f": "hpp4J3VqNfWAUOO0d1Us",
+    "villager_m": "CwhRBWXzGAHq8TQ4Fs17",
+    "mystery": "SAz9YHcvj6GT2YYXdXww",
+    "knight": "JBFqnCBsd6RMkjVDRZzb",
+    "torchVillager": "pqHfZKP75CvOlQylNhV4",
+    "ranger": "EXAVITQu4vr4xnSDxMaL",
+    "warrior": "cgSgspJ2msm6clMCkdW9",
+    "witch": "Xb7hH8MSUJpSbSDYk0k2",
+    "wizard": "onwK4e9ZLuTAKqWW03F9",
+    "dwarf": "pNInz6obpgDQGcFmaJgB",
+    "elder": "iP95p4xoKVk53GoZ742B",
+    "mayor": "IKne3meq5aSn9XLyUdCD",
+    "pierre": "TX3LPaxmHKxFdv7VOQHJ",
+    "clint": "cjVigY5qzO86Huf0OWal",
+    "gunther": "nPczCjzI2devNBz1zQrb"
+  },
+  "modelIds": {
+    "beti": "eleven_v4",
+    "ranger": "eleven_v4"
+  },
+  "previewCandidates": {},
+  "selectedPreviewIndex": {},
+  "stockFallbackVoiceIds": {
+    "beti": "FGY2WhTYpPnrIDTdsKH5"
+  }
+}
